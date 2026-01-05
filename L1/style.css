@@ -1,0 +1,59 @@
+body{
+    background-color: #fff;
+    text-align: center;
+
+}
+header{
+    margin-top: 64px;
+    margin-left: 415px;
+    gap: 24px;
+    width: 610px;
+    height: 301px;
+}
+h1{
+    height: 145px;
+    font-size: 64px;
+    line-height: 80px;
+    font-weight: 800;
+}
+p{
+    width: 607px;
+    height: 54px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    line-height: 100% ;
+    color: #252525;
+    font-style: ;
+}
+
+
+button{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 18px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    width: 158px;
+    height: 54px;
+    cursor: pointer;
+    border-radius: 16px;
+    padding: 18px 48px;
+    background-color: #252525;
+    color: #fff;
+    gap: 10px;
+}
+section{
+    width: 1312px;
+    height: 592px;
+    margin: 83px 0 0 64px;
+    gap: 16px;
+}
+section img{
+    display: inline-block;
+    width: 316px;
+    height: 288px;
+    border-radius: 16px;
+
+}

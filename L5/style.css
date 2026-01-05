@@ -1,0 +1,54 @@
+body{
+    width: 1440px;
+    height: 954px;
+    font-family:'Avenir', sans-serif;
+}
+h1{
+    width : 531px;
+    height : 208px;
+    margin-top: 64px;
+    margin-left: 90px;
+    font-weight: 700;
+    font-size: 88px;
+    line-height: 104px;
+    letter-spacing: 0%;
+    display: b;
+    
+}
+.cards{   
+    width: 1312px;
+    height: 549px;
+    position: absolute;
+    top: 341px;
+    left:64px;
+}
+.card{
+    display: inline-block;
+    width: 400px;
+    height: 549px;
+    margin-left: 33px;
+    box-sizing:border-box;
+}
+.card span{
+    width: 38px;
+    height: 44px;
+    color: #2525258C;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+p{
+    width: 400px;
+    height: 132px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    margin-bottom: 4px;
+    color: #252525CC;
+}
+.card img{
+    width: 400px;
+    height: 345px;
+}

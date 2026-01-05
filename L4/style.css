@@ -1,0 +1,70 @@
+body{
+    width: 1440px;
+    height: 999px;
+    font-family: 'Avenir', sans-serif;
+}
+img{
+    width: 716px;
+    height: 932px;
+    margin-top:67px;
+
+}
+section{
+    padding: 80px 112px;
+    position: absolute;
+    top:2px;
+    left: 716px;
+    width: 724px;
+    height: 997px;
+    
+}
+h1{
+    width: 500px;
+    height: 153px;
+    font-weight: 700;
+    line-height: 80px;
+    letter-spacing: 0%;
+    font-size: 64px;
+    margin-bottom: 32px;
+    margin-block-start: 0px;
+}
+.section1{
+    width: 500px;
+    height: 144px;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 1.5;
+    letter-spacing: 0%;
+    margin-bottom: 32px;
+    
+}
+button{
+    width: 158px;
+    height: 54px;
+    border-radius: 16px;
+    color: #ffffff;
+    padding: 18px 48px;
+    background-color:#252525 ;
+    margin-bottom:88px;
+}
+span{
+    display: block;
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 4px;
+    color: #252525CC;
+}
+.section2{
+    width: 500px;
+    height: 147px;
+}
+.section2 p{
+    width: 500px;
+    height: 99px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}

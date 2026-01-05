@@ -1,0 +1,93 @@
+body{
+    width: 1440px;
+    height: 1272px;
+    background-color:#FFFFFF;
+    margin: 0;
+    font-family: 'Avenir',sans-serif;
+}
+header{
+    display: inline-block;
+    width: 444px;
+    height: 473px;
+    Gap: 24px;
+    position:absolute;
+    top: 137px;
+    left: 64px;
+    
+}
+h1{
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 80px;
+    height: 231px;
+}
+p{
+   font-weight: 400;
+   font-size: 26px;
+   line-height: 1.5;
+   letter-spacing: 0%;
+   
+}
+button{
+    width: 157px;
+    height: 50px;
+    border-radius: 18px;
+    color: #FFFFFF;
+    background-color:#252525;
+    padding: 16px 32px;
+    gap: 10px;
+}
+aside{
+    display: inline-block;
+    width: 900px;
+    background-color: aquamarine;
+    
+}
+aside .image4{
+    display: inline-block;
+    width: 408px;
+    height: 480px;
+    position: absolute;
+    top: 65px;
+    left: 525px;
+    border-radius: 16px;
+}
+aside .image5{
+    display: inline-block;
+    position: absolute;
+    width: 408px;
+    height: 480px;
+    top: 217px;
+    left: 968px;
+    border-radius: 16px;
+}
+picture{
+    display: inline-block;
+    width: 1316px;
+    height: 440px;
+    position:absolute;
+    top: 769px;
+    left: 64px;
+    
+}
+picture div{
+    display: inline-block;
+    margin-left: 23px;
+    
+}
+picture div img{
+    width: 412px;
+    height: 381px;
+    border-radius: 16px;
+    
+    
+}
+picture div figcaption{
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color:#25252540;
+    margin-bottom: 4px;
+}
+

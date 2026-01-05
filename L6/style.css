@@ -1,0 +1,80 @@
+body{
+    width:1440px;
+    height: 926px;
+     font-family:'Avenir', sans-serif;
+     box-sizing: border-box;
+}
+h1{
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 88px;
+    letter-spacing: 0%;
+    width: 833px;
+    height: 176px;
+    margin-top: 64px;
+    margin-left: 64px;
+}
+section{
+    width: 1312px;
+    height: 559px;
+    margin-left: 64px;
+    margin-top: 32px;
+    position: absolute;
+    top: 340px;
+}
+.card{
+    width: 316px;
+    height: 559px;
+    margin-left: 8px;
+    display: inline-block;
+
+}
+span{
+    width: 316px;
+    height: 55px;
+    font-size: 40px;
+    font-weight: 700;    
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #25252559;
+   
+}
+ section .card p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0%;
+    width: 316px;
+    height: 66px;
+    color: #252525CC
+}
+img{
+    width: 316px;
+    height: 402px;
+    border-radius: 24px;
+}
+.Title{
+    position: absolute;
+    top: 315px;
+    width: 327px;
+    height: 147px;
+    padding: 24px 80px 24px 24px;
+
+}
+.Title h2{
+    width: 48px;
+    height: 44px;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0%;
+}
+.Title p{
+    width: 213px;
+    height: 66px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0%;
+    color: #252525CC
+}
